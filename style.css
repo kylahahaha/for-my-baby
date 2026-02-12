@@ -1,0 +1,475 @@
+/* --- General Body and Container Styling (No change from previous) --- */
+body {
+    font-family: 'Open Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #e7eefe, #9fa6f3);
+    color: #4a4a4a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+    line-height: 1.6;
+    overflow-y: auto;
+}
+
+.container {
+    background-color: rgba(226, 247, 229, 0.95);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    max-width: 900px;
+    width: 90%;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 1;
+}
+
+/* --- Initial Screen Specific Styles (No change from previous) --- */
+.initial-screen {
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.question-text {
+    font-family: 'Great Vibes', cursive;
+    color: #087db7;
+    font-size: 3.5em;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    user-select: none;
+}
+
+/* --- Button Styling (No change from previous) --- */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+    z-index: 10;
+}
+
+button {
+    padding: 18px 35px;
+    font-size: 1.3em;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    outline: none;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    flex-shrink: 0;
+}
+
+.btn-primary {
+    background-color: #ff6b6b;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #3998e6;
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.btn-secondary {
+    background-color: #f4d35e;
+    color: #4a4a4a;
+    position: relative;
+    left: 0;
+    top: 0;
+}
+
+.btn-secondary:hover {
+    background-color: #e6c54c;
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* --- Main Content Styling (No change from previous) --- */
+.main-screen {
+    padding-top: 20px;
+}
+
+.main-nav {
+    background-color: rgba(107, 176, 255, 0.9);
+    border-radius: 15px;
+    margin-bottom: 40px;
+    padding: 10px 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.main-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.main-nav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 12px 25px;
+    display: block;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+.main-nav ul li a:hover {
+    background-color: rgba(47, 233, 30, 0.8);
+    transform: translateY(-2px);
+}
+
+.page {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 35px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.section-title {
+    font-family: 'Great Vibes', cursive;
+    color: #1ee94d;
+    font-size: 2.8em;
+    margin-top: 0;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* --- Home Section Specifics (Updated for longer message) --- */
+.home-section .welcome-message {
+    font-size: 1.15em; /* Slightly larger for emphasis */
+    color: #333;
+    text-align: center;
+    margin-bottom: 25px;
+    line-height: 1.7; /* Improved readability for longer text */
+}
+.home-section .call-to-action {
+    font-style: italic;
+    font-weight: bold;
+    color: #8b6bff;
+    margin-top: 30px;
+    font-size: 1.2em;
+    text-align: center;
+}
+
+/* --- NEW SECTION: About Her Styles --- */
+.about-her-section .her-profile {
+    display: flex;
+    flex-direction: column; /* Default to column for small screens */
+    align-items: center;
+    gap: 30px;
+}
+
+.about-her-section .her-photo {
+    width: 250px; /* Fixed width for the photo */
+    height: 250px; /* Fixed height for the photo */
+    border-radius: 50%; /* Make the photo circular */
+    object-fit: cover; /* Ensures image covers the area without distortion */
+    border: 5px solid #afffc4; /* Themed border around the photo */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* Soft shadow for depth */
+}
+
+.about-her-section .her-details {
+    flex: 1; /* Allows details to take remaining space in wider layouts */
+    text-align: center; /* Center text within details block */
+}
+
+.about-her-section .about-text {
+    font-size: 1.1em;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    max-width: 600px; /* Limit width for readability */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.about-her-section .favorites-list {
+    background-color: #fff0f5; /* Very light pink background for favorites */
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.05); /* Inner shadow for a subtle inset look */
+    max-width: 500px; /* Limit width for list */
+    margin: 0 auto; /* Center the list */
+}
+
+.about-her-section .favorites-list h3 {
+    font-family: 'Open Sans', sans-serif;
+    color: #1ee95b;
+    font-size: 1.6em;
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.about-her-section .favorites-list ul {
+    list-style: none; /* Remove default bullets */
+    padding: 0;
+    margin: 0;
+    text-align: left; /* Align list items to the left */
+}
+
+.about-her-section .favorites-list li {
+    font-size: 1.05em;
+    color: #4a4a4a;
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 25px; /* Space for custom bullet */
+}
+
+.about-her-section .favorites-list li:last-child {
+    margin-bottom: 0;
+}
+
+.about-her-section .favorites-list li::before {
+    content: '💖'; /* Custom heart bullet */
+    position: absolute;
+    left: 0;
+    color: #6bff6e; /* Themed color for the heart */
+    font-size: 0.9em;
+    top: 2px;
+}
+/* END NEW SECTION */
+
+/* --- Gallery Section (No change from previous) --- */
+.grid-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.memory-item {
+    background-color: #e0ffe7;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.memory-item:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.memory-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 3px solid #afffbc;
+}
+
+.memory-item .description {
+    padding: 20px;
+}
+
+.memory-item h3 {
+    font-family: 'Open Sans', sans-serif;
+    color: #1ee925;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.4em;
+}
+
+.memory-item p {
+    font-size: 1em;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* --- Message Section (No change from previous) --- */
+.valentine-message {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1.2em;
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.valentine-message.signature {
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.8em;
+    margin-top: 30px;
+    color: #8a1ee9;
+}
+
+/* --- Feedback Section (No change from previous) --- */
+.feedback-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 25px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.form-label {
+    font-size: 1.1em;
+    color: #333;
+    font-weight: 600;
+    text-align: center;
+}
+
+textarea {
+    padding: 15px;
+    border: 1px solid #cbafff;
+    border-radius: 10px;
+    font-size: 1.1em;
+    resize: vertical;
+    min-height: 120px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+textarea:focus {
+    border-color: #3d1ee9;
+    box-shadow: 0 0 8px rgba(233, 30, 99, 0.3);
+    outline: none;
+}
+
+.acknowledgement-message {
+    margin-top: 25px;
+    color: #744caf;
+    font-weight: bold;
+    font-size: 1.2em;
+    text-align: center;
+}
+
+/* --- Floating Hearts Animation (No change from previous) --- */
+@keyframes float {
+    0% { transform: translateY(0) translateX(0) rotate(0deg) scale(1); opacity: 1; }
+    25% { transform: translateY(-30px) translateX(15px) rotate(8deg) scale(1.05); opacity: 0.9; }
+    50% { transform: translateY(-60px) translateX(-15px) rotate(-8deg) scale(1.1); opacity: 0.7; }
+    75% { transform: translateY(-90px) translateX(15px) rotate(8deg) scale(1.05); opacity: 0.4; }
+    100% { transform: translateY(-120px) translateX(-15px) rotate(-8deg) scale(0.9); opacity: 0; }
+}
+
+.heart {
+    position: fixed;
+    font-size: 2.5em;
+    pointer-events: none;
+    animation: float 7s ease-in-out forwards;
+    z-index: -1;
+    filter: drop-shadow(0 0 3px rgba(0,0,0,0.1));
+}
+
+/* --- Custom Scrollbar Styling (No change from previous) --- */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #77ff6b;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #39e65f;
+}
+
+/* --- Keyframe for Yes button pulse (No change from previous) --- */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+.pulse {
+    animation: pulse 1s infinite alternate;
+}
+
+/* --- Responsive Design Media Queries (Updated for new section) --- */
+@media (max-width: 850px) {
+    .container {
+        padding: 30px;
+        max-width: 95%;
+    }
+    .question-text {
+        font-size: 2.8em;
+    }
+    .section-title {
+        font-size: 2.2em;
+    }
+    .main-nav ul {
+        flex-direction: column;
+    }
+    .main-nav ul li {
+        width: 100%;
+    }
+    .main-nav ul li a {
+        padding: 10px 15px;
+        text-align: center;
+    }
+    .grid-gallery {
+        grid-template-columns: 1fr;
+    }
+    .valentine-message {
+        font-size: 1.1em;
+    }
+    .valentine-message.signature {
+        font-size: 1.5em;
+    }
+
+    /* About Her Section on smaller screens */
+    .about-her-section .her-profile {
+        flex-direction: column; /* Stack photo and details */
+    }
+    .about-her-section .her-photo {
+        width: 200px; /* Slightly smaller photo */
+        height: 200px;
+    }
+}
+
+@media (max-width: 500px) {
+    .container {
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+    .question-text {
+        font-size: 2.2em;
+    }
+    .buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+    button {
+        padding: 15px 25px;
+        font-size: 1.1em;
+    }
+    .section-title {
+        font-size: 1.8em;
+    }
+    .page {
+        padding: 25px;
+        border-radius: 10px;
+    }
+    .about-her-section .favorites-list {
+        padding: 15px;
+    }
+    .about-her-section .favorites-list li {
+        font-size: 1em;
+    }
+}

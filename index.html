@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dearest Valentine 💝</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for elegant typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Initial Valentine's Question Container -->
+    <div id="valentine-question-container" class="container initial-screen">
+        <h1 class="question-text">Will You Be My Valentine?</h1>
+        <div class="buttons">
+            <button id="yes-button" class="btn-primary">Yes, Always!</button>
+            <button id="no-button" class="btn-secondary">No</button>
+        </div>
+    </div>
+
+    <!-- Main Website Content Container -->
+    <div id="main-content" class="container main-screen" style="display: none;">
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#home">Our Story</a></li>
+                <li><a href="#about-her">All About you</a></li> <!-- New Navigation Item -->
+                <li><a href="#gallery">Favorite pictures of you</a></li>
+                <li><a href="#message">My Message to You</a></li>
+                <li><a href="#feedback">Share Your Feelings</a></li>
+            </ul>
+        </nav>
+
+        <!-- Home Section: Landing page after 'Yes' -->
+        <section id="home" class="page home-section">
+            <h2 class="section-title">Welcome to Your Special Place!</h2>
+            <p class="welcome-message">
+                Do you remember, my love, the day we first met? That ordinary moment turned into the start of our amazing story together. Every moment since then is not just a memory; it’s a treasure in my heart. Each one shines bright and brings warmth to my life.
+
+This little space on the internet is a small way to show my love for you and celebrate our beautiful journey together. I cherish it more than anything, and I wouldn't trade it for anything in the world. With every photo I've chosen, capturing our joy, and every word I've written, I hope you feel my love reaching out to you.
+
+Thank you for being you: your bright smile lights me up. Your kindness, and your laughter is the sweetest sound to me. You fill my life with endless joy, and a love that completes me.
+
+You are my greatest dream come true, my partner in everything, and the heartbeat of my life. Happy Valentine's Day, my forever Valentine!
+            </p>
+            <p class="call-to-action">Let's delve deeper into what makes you so amazing... or relive some of my favorite photos of you... click 'All About You' or 'Favorite pictures of you' above!</p>
+        </section>
+
+        <!-- NEW SECTION: All About Her -->
+        <section id="about-her" class="page about-her-section">
+            <h2 class="section-title">All About My Wonderful Valentine</h2>
+            <div class="her-profile">
+                <img src="her_profile_picture.jpg" alt="A beautiful picture of" class="her-photo">
+                <div class="her-details">
+                    <p class="about-text">My love, where do I even begin? You are so incredibly pretty, and every time I see you, my heart feels so happy. You are perfect, just the way you are. When you smile, your lips are so lovely, and they make me want to smile too. Your smile lights up my world!
+
+And those eyes of yours? They are absolutely stunning! They sparkle and shine, and I can get lost in them for hours. When you look at me, it feels like I'm the only person in the room, and it makes me feel so special.
+
+I also love how you choose your hair color. You have such a fun way of exploring different shades, and each one suits you perfectly! Whether it's a bright color or something soft and natural, you always look amazing. It shows your fun personality and how much you love to express yourself. It’s just one more reason why I admire you so much.
+
+This little corner is just a small glimpse into how wonderful you are. I want to celebrate all the little things that make you unique. Your quirks and smiles, your laughter and kindness—all of it makes me love you even more. You really are a mix of beauty, strength, and joy.
+
+Thank you for being you. I feel so lucky to have you in my life, and every moment with you is a treasure. You are truly my greatest joy, and I can’t wait to make more memories together.</p>
+                    <div class="favorites-list">
+                        <h3>Her Favorite Things:</h3>
+                        <ul>
+                            <li><strong>Color: You like both Green and Blue colors</strong></li>
+                            <li><strong>Food: You like Mangga, Mais, Adobo, Menudo JAHHAHAHDJA, AND OF COURSE KWEK-KWEK</strong></li>
+                            <li><strong>Movie/Show: You like movies na about myths, fantasy, like percy jackson, you also like harry potters. AND ALSOOOOOO STRANGERTHINGS!!!</strong></li>
+                            <li><strong>Hobbies: Reading(sometimes), Napping of course, also likes kissing me and hugging me.</strong></li>
+                            <li><strong>Flower: Tulips! white Tulips</strong></li>
+                            <li><strong>Animal: YOUUU LIKEEEE PANPANNNNNNNN</strong></li>
+                            <!-- Add more favorites here! -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- END NEW SECTION -->
+
+        <!-- Memory Gallery Section -->
+        <section id="gallery" class="page gallery-section">
+            <h2 class="section-title">My Favorite Photos of you.</h2>
+            <div id="photo-gallery" class="grid-gallery">
+                <!-- Memory items will be dynamically loaded here by JavaScript -->
+            </div>
+        </section>
+
+        <!-- Special Valentine's Message Section -->
+        <section id="message" class="page message-section">
+            <h2 class="section-title">A Special Valentine's Message For You</h2>
+            <p class="valentine-message">My darling,</p>
+            <p class="valentine-message">On this Valentine's Day, my heart overflows with gratitude for your presence in my life. You are my sunshine on cloudy days, my calm in the storm, and the greatest adventure I could ever ask for. Every day with you is a gift, and I fall deeper in love with you. Thank you for being my everything. I love you more than words can say.</p>
+            <p class="valentine-message signature">- kyla</p>
+        </section>
+
+<!-- Updated Feedback Section with Formspree Integration -->
+<section id="feedback" class="page feedback-section">
+    <h2 class="section-title">How Did This Make You Feel?</h2>
+    <!-- Add the 'action' and 'method' attributes to your form -->
+    <form id="feedback-form" class="feedback-form" action="https://formspree.io/f/xjgegqva" method="POST">
+        <label for="feedback-message" class="form-label">You can share your thoughts and feelings, baby:</label>
+        <!-- Add the 'name' attribute to your textarea -->
+        <textarea id="feedback-message" name="message" rows="7" placeholder="Your words mean the world to me..."></textarea>
+        <button type="submit" class="btn-primary">Send</button>
+    </form>
+    <p id="feedback-acknowledgement" class="acknowledgement-message" style="display: none;">Thank you for sharing your beautiful feelings with me! ❤️</p>
+</section>
+
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
